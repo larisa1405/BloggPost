@@ -1,0 +1,27 @@
+Day 40:  Exercises / Self Study / Lab 
+
+Mini Project  -  Bloggy Demo 
+
+  
+
+A ZIP file (Bloggy.Demo.ZIP) containing the project is located in the Mini Project folder for this week 
+
+Download and Unzip file Bloggy.Demo.ZIP  
+
+Analyze the project to see what is needed to make it run 
+
+Fix project so it has CRUD functionality 
+
+  
+
+When you are finished, send a screenshot to Mats of the console app after completing the following steps: 
+
+Add 2 new blog posts 
+
+Edit 2 blog posts 
+
+Delete 2 blog posts 
+
+Do not perform all three actions (add, edit, delete) on the same blog posts. 
+
+  
